@@ -20,6 +20,7 @@ The current version is a candidate, not a stable release. A direct installation 
 | [project-custom-instructions.txt](project-custom-instructions.txt) | Stable bootstrap for active ChatGPT Project settings |
 | [project-source-workflow.md](project-source-workflow.md) | Universal source operations and framework maintenance |
 | [project-system.md](project-system.md) | Starter project-specific governing instructions |
+| [project-readme-template.md](project-readme-template.md) | Optional AI-ready README template for authorized documentation work |
 | README.md | This guide |
 | .gitignore | Local secrets, caches and editor artifacts; not a security boundary |
 
@@ -61,6 +62,10 @@ Use natural-language requests such as:
 | Remove the Project Source Framework | Restore the pre-installation structure by default, preserving newer project data and independent improvements |
 
 Follow the workflow for all maintenance. Before installation, update, rollback, removal or substantial repair, plan proportionately, review and rate the plan out of 10, recommend improvements and assess simplification. Simplify only when quality, functionality, reliability and safeguards are preserved or improved. Execute the refined plan and verify results without unnecessary user intervention; a rating is not verification, and planning-only requests are read-only. The workflow records the exact upstream revision and original verified pre-installation restoration baseline. Before activating updates, verify cumulative reversibility across successive versions using recoverable history and migration mappings, preserving newer records and independent improvements. Reconcile local differences against actual prior upstream and incoming content. Verify only affected functionality; resolve material conflicts and permission changes before affected activation. Authorized maintenance covers necessary in-scope changes and verified redundant framework cleanup, not unique project data, original uploaded sources or unrelated files. Do not rewrite history.
+
+### Optional README Maintenance
+
+For an authorized README creation or improvement, use the [AI-ready README template](project-readme-template.md) under the workflow's README Maintenance provision. Retrieve the raw template from the installed upstream revision by default, or an explicitly authorized compatible revision. Adapt it to the actual project, resolve placeholders, preserve unique documentation and include architecture diagrams only where useful. AI-only onboarding and maintenance are separate HTML comments by default; they are navigation, not governing authority or private storage. For example, request “Improve this project's README using the universal README template.” Planning-only requests do not authorize changes. Existing READMEs are not replaced automatically, the template is not installed in downstream projects, and ordinary operation does not depend on it.
 
 ### Remove Framework
 
