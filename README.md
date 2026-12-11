@@ -20,7 +20,7 @@ The current version is a candidate, not a stable release. A direct installation 
 | [project-custom-instructions.txt](project-custom-instructions.txt) | Stable bootstrap for active ChatGPT Project settings |
 | [project-source-workflow.md](project-source-workflow.md) | Universal source operations and framework maintenance |
 | [project-system.md](project-system.md) | Starter project-specific governing instructions |
-| [project-readme-template.md](project-readme-template.md) | Optional AI-ready README template for authorized documentation work |
+| [project-readme-template.md](project-readme-template.md) | Compatibility reference to the independent [Universal README Template](https://github.com/jaredwines/universal-readme-template) for optional authorized documentation work |
 | README.md | This guide |
 | .gitignore | Local secrets, caches and editor artifacts; not a security boundary |
 
@@ -67,7 +67,7 @@ Follow the workflow for all maintenance. Before installation, update, rollback, 
 
 ### Optional README Maintenance
 
-For an authorized README creation or improvement, use the [AI-ready README template](project-readme-template.md) under the workflow's README Maintenance provision. Retrieve the raw template from the installed upstream revision by default, or an explicitly authorized compatible revision. Adapt it to the actual project, resolve placeholders, preserve unique documentation and include architecture diagrams only where useful. AI-only onboarding and maintenance are separate HTML comments by default; they are navigation, not governing authority or private storage. For example, request “Improve this project's README using the universal README template.” Planning-only requests do not authorize changes. Existing READMEs are not replaced automatically, the template is not installed in downstream projects, and ordinary operation does not depend on it.
+For an authorized README creation or improvement, use the independent [Universal README Template](https://github.com/jaredwines/universal-readme-template) under the workflow's README Maintenance provision. Retrieve the raw [readme-template.md](https://github.com/jaredwines/universal-readme-template/blob/07a16af21b22181678c473cb640108c94c5141b9/readme-template.md) at the exact template revision specified by the installed workflow by default, or an explicitly authorized compatible revision. Earlier framework revisions containing the full template retain their original revision-pinned retrieval contract; the [legacy path](project-readme-template.md) is now a compatibility reference, not a complete template. Standalone template usage does not require framework installation. Adapt it to the actual project, resolve placeholders, preserve unique documentation and include architecture diagrams only where useful. AI-only onboarding and maintenance are separate HTML comments by default; they are navigation, not governing authority or private storage. For example, request “Improve this project's README using the universal README template.” Planning-only requests do not authorize changes. Existing READMEs are not replaced automatically, the template is not installed in downstream projects, and ordinary operation does not depend on it.
 
 ### Remove Framework
 
