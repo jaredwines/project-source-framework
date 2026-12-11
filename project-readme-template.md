@@ -2,6 +2,16 @@
 
 [Concise description of the project's purpose, functionality and intended use. Adapt sections to the project; resolve placeholders and omit inapplicable sections.]
 
+<!--
+TEMPLATE ADAPTATION — AI ASSISTANTS ONLY
+
+This template provides a flexible, non-exhaustive documentation structure. Adapt its sections and organization to the actual project. Retain applicable core sections, omit inapplicable sections, and add meaningful project-specific sections wherever they improve clarity or preserve existing documentation.
+
+When adapting an existing README, identify and preserve its unique information, functionality descriptions, requirements, safeguards, examples, references, maintenance procedures and validation evidence. Consolidate overlapping content only when its substantive meaning is retained. Do not remove meaningful documentation merely because it does not fit a predefined section. Before finalizing, compare the adapted README with the previous valid version to verify preservation of meaningful content and references.
+
+The template may be used independently without installing the Project Source Framework or introducing additional runtime dependencies. Adapt AI navigation to the project's actual governing sources and capabilities; omit inapplicable guidance.
+-->
+
 ## Repository Structure
 
 | Source | Responsibility |
