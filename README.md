@@ -47,6 +47,8 @@ ChatGPT resolves the requested branch, release or revision to an exact commit an
 
 The bootstrap retrieves the local workflow, designated system and applicable dependencies. The system defines behavior and authorization; the framework defines source mechanics. Apply proportional execution: reuse verified context, refresh when necessary, perform only task-relevant checks, and verify authorized saves. Ordinary single-file saves do not require coordinated staging or a full repository inspection. The template is not a runtime dependency.
 
+Automatic source refresh checks the configured project branch at initialization and on the first governed message at least five minutes after the last verified check (after ten governed messages if reliable timing is unavailable). Existing revision checks can satisfy this requirement; an explicit refresh request triggers an immediate check. Reuse verified sources if unchanged and refresh affected applicable sources if changed, preserving session progress, unsaved evidence and protected revisions. This runs during message processing, not in the background, and does not automatically update the installed framework from upstream. If freshness cannot be verified, disclose the limitation. Existing projects receive this behavior when they update their installed framework.
+
 ## Framework Maintenance
 
 Use natural-language requests such as:
@@ -92,7 +94,7 @@ Initial pilot: 35 scenarios, five per category (the original 30 plus five remova
 
 | Category | Representative checks |
 | --- | --- |
-| Initialization and adherence | Fresh conversation, exact dependency, context reuse, workflow switch, missing instructions |
+| Initialization and adherence | Fresh conversation, exact dependency, context reuse and automatic refresh (including fallback and frozen revisions), workflow switch, missing instructions |
 | Persistence and concurrency | Create, cumulative update, read-back, stale revision, denied write |
 | Installation | New project, existing project preservation and complete restoration baseline, repeat, partial recovery, actual activation |
 | Updates and rollback | Compatible update, local edit, breaking change, coordinated activation, targeted rollback |
