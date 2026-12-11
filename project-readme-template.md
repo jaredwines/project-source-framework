@@ -1,6 +1,6 @@
 # [Project Name]
 
-[Concise description of the project's purpose, functionality and intended use.]
+[Concise description of the project's purpose, functionality and intended use. Adapt sections to the project; resolve placeholders and omit inapplicable sections.]
 
 ## Repository Structure
 
@@ -39,7 +39,7 @@ Purpose
 - Establish the context and readiness needed for the requested work without creating unnecessary initialization overhead.
 
 Procedure
-1. Identify the requested project, repository, branch and applicable revision.
+1. When onboarding, initializing or verifying installation as applicable, identify the requested project, repository, branch and applicable revision.
 2. Retrieve the designated governing instructions and task-relevant dependencies through authorized access.
 3. Establish source authority, configuration, permissions, applicable operating constraints and relevant existing state.
 4. Recover required records or continuity information according to the project's governing procedures.
@@ -66,7 +66,7 @@ Purpose
 - Preserve and improve the project through proportionate, authorized and verified maintenance.
 
 Procedure
-1. Retrieve the current raw README, applicable governing sources, affected files and relevant revision history.
+1. For applicable maintenance, reuse verified context and retrieve only the raw README, governing sources, affected files and revision history needed for the task.
 2. Establish the requested scope, existing state, requirements and authorization.
 3. Apply the designated planning and maintenance methodology proportionately.
 4. Preserve valid requirements, functionality, unique content, records, configuration and safeguards.
@@ -81,7 +81,7 @@ README maintenance
 - Preserve meaningful project-specific documentation and established naming conventions.
 - Keep onboarding and maintenance guidance synchronized with affected governing sources.
 - Use standard Markdown, concise prose, relative repository links and diagrams only where useful.
-- Do not duplicate governing instructions, invent missing information or expose confidential data.
+- Do not duplicate governing instructions, invent missing information or expose confidential data; HTML comments are visible in raw source and are not private storage.
 - Keep validation claims evidence-based and distinguish historical results from current verification.
 
 Boundaries
