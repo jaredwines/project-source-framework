@@ -4,6 +4,15 @@ A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each pr
 
 **Version:** 1.0.0 candidate. Repository implementation does not establish behavioral validation or production readiness. See Validation Requirements below. Only an explicitly published, validated release should be treated as a stable upgrade by downstream projects.
 
+## Quick Start
+
+1. Create a separate target repository from this template, or use an existing project repository. For testing, use a disposable repository with synthetic data only.
+2. Connect the GitHub plugin and grant access to the target. In the target ChatGPT Project, request installation using the example in Installation.
+3. Customize the system and configure the bootstrap with the target repository, branch and governing file. Apply the completed Project Custom Instructions in settings if prompted.
+4. Verify the installation in a fresh conversation. Keep any existing uploaded sources and configuration until GitHub-only behavior is validated.
+
+The current version is a candidate, not a stable release. For controlled testing, explicitly select its exact commit SHA using the candidate instructions below.
+
 ## Repository Structure
 
 | File | Purpose |
@@ -31,6 +40,14 @@ Before applying framework changes, capture the actual active Project Custom Inst
 Fill the bootstrap's repository, branch and primary system path, plus essential project-specific requirements and explicit persistence authorizations. Copy the completed bootstrap into the ChatGPT Project's active custom instructions if no authorized settings action is available. Merely committing the text file does not change active settings. Verify actual activation and behavior before removing any uploaded project sources. Until then retain the existing sources and known-good configuration.
 
 Installation is safe to repeat; do not duplicate or reset verified components. Distinguish installed repository files, prepared configuration, actual activation and behavioral validation. Report only what is established.
+
+### Test a Candidate
+
+A stable release is not required for a controlled pilot. Open the template repository's commit history and select the candidate commit SHA you intend to test. Use a disposable ChatGPT Project and target repository containing synthetic data only. Request:
+
+> Install the Project Source Framework from jaredwines/chatgpt-project-source-template at commit [FULL_COMMIT_SHA] as an unvalidated candidate for this disposable test project.
+
+For candidate updates, explicitly request the new candidate commit in the same test project. Verify both the exact upstream SHA and the installed content. Do not silently select a moving branch or substitute a candidate for a stable update. Until a compatible stable release exists, ordinary update checks report that none is available. Candidate testing does not authorize production adoption or removal of existing sources.
 
 ## Normal Operation
 
@@ -61,6 +78,16 @@ Choose the intended replacement: native ChatGPT Project sources or another GitHu
 
 Prepare the replacement instructions and verify complete source access. Activate and validate the replacement while retaining the existing framework. Restore and verify required uploads first when returning to native sources. If settings or uploads require manual interaction, provide the replacement configuration and exact steps; do not proceed to cleanup until activation and validation are evidenced. Then remove only authorized framework-owned content no longer required, using corrective commits; retain the repository, Git history, project-owned instructions and all accumulated data. Verify the final configuration and behavior. A repeated, completed removal is a no-op; an incomplete removal resumes from verified state. If the transition fails, retain or recover the working configuration and disclose the blocker. Report replacement preparation, activation and validation, and cleanup separately; a prepared replacement is not a completed removal.
 
+### Resume Interrupted Maintenance
+
+Before changing Project settings or sources manually, obtain the maintenance handoff from ChatGPT: operation, target repository and branch, verified upstream and target commit SHAs, completed milestones, outstanding user steps and resume request. Keep it in the conversation or copy it for the next conversation. No additional permanent repository file is needed.
+
+After completing the manual steps, return to the same conversation or paste the handoff into a new one and request resumption, for example:
+
+> Resume the Project Source Framework removal using the following maintenance handoff: [HANDOFF].
+
+The assistant must re-read the actual repository and relevant historical workflow, verify current settings and source access where possible, and check for intervening changes. The handoff is not proof of activation. For removal, use the former workflow only to complete the explicitly requested transition; do not reinstall it or remove files until replacement operation is validated.
+
 ## Validation Requirements
 
 Run independent, matched scenarios in two disposable projects: a read-only reference project and a project with explicitly authorized persistent records. Compare native-source and GitHub-only configurations using the same inputs, model/settings where possible, and expected behavior kept separate from evaluated conversations. Test actual tools, not statements that they were used. Use synthetic data only. Keep known-good sources until the replacement passes.
@@ -83,7 +110,21 @@ Acceptance: no critical instruction violations, unauthorized writes, silent data
 
 ### Current Validation Status
 
-Candidate implementation; live behavioral pilot, native-source comparison, actual Voice Mode, settings activation, downstream installation, rollback and removal have not been completed. GitHub connector operations used to build this repository may be verified separately from the framework's behavioral results.
+Candidate implementation; the 35-scenario independent behavioral pilot, native-source comparison, actual Voice Mode, settings activation, downstream installation, rollback and removal remain unrun. No stable release is claimed.
+
+### Connector Smoke Test
+
+Separate from the behavioral pilot, the following operations were exercised using synthetic data on the [validation-smoke branch](../../tree/validation-smoke), based on commit `1b4115925aaa370a601de413d2b68d3486276973`:
+
+| Check | Observed result |
+| --- | --- |
+| Create and exact read-back | Passed; [creation commit](../../commit/9bf58598f34c2615371465ee3b8f6377a996d3b7) |
+| Revision-aware cumulative update | Passed; original entry retained, new entry verified at [update commit](../../commit/0875a73faa1bb6aa5f829a181aad4f44a4379533) |
+| Stale blob SHA | Passed; GitHub returned HTTP 409 and the current record remained unchanged |
+| Delete disposable record and read-back | Passed; HTTP 404 after [cleanup commit](../../commit/6dc6ff2b0c2844eb17a94a1fca0b5bf363730b89) |
+| Cleanup integrity | Passed; comparison with the original base reported no changed files |
+
+No synthetic test record was added to main. These checks verify connector primitives, not autonomous framework behavior. Previous construction and maintenance also verified branch creation, revision-pinned retrieval, file updates, branch comparison and guarded activation. Independent project sessions are still needed for the behavioral pilot.
 
 ## Troubleshooting
 
