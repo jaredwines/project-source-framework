@@ -6,7 +6,7 @@ Upstream: jaredwines/project-source-framework
 Upstream revision: not-installed
 Pre-installation revision: not-installed
 
-Populate the revision fields on installation with the exact upstream commit and verified restoration baseline commit. Keep the original baseline recoverable across maintenance. The template uses not-installed sentinels; a commit cannot contain its own SHA. Keep this workflow identical to upstream except for installation metadata. This workflow governs source operations, not project-specific behavior or permissions.
+Populate the revision fields on installation with the exact upstream commit and verified restoration baseline commit. Keep the original baseline recoverable across maintenance. The upstream workflow uses not-installed sentinels; a commit cannot contain its own SHA. Keep this workflow identical to upstream except for installation metadata. This workflow governs source operations, not project-specific behavior or permissions.
 
 **Proportional Execution:** Perform only the retrieval, verification, maintenance and user interaction needed for the authorized task. Reuse verified information. Scale checks to the affected functionality and risk. Release certification is not a prerequisite for ordinary operation or explicitly authorized candidate adoption. Continue safe independent work when another step is blocked; never bypass essential safeguards, project requirements or platform approvals.
 

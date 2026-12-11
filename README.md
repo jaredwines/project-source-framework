@@ -1,6 +1,6 @@
 # Project Source Framework
 
-A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each project keeps its own authoritative repository; the template is accessed only for installation and maintenance. No external scripts, servers or synchronization services are required.
+A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each project keeps its own authoritative repository; the upstream framework is accessed only for installation and maintenance. No external scripts, servers or synchronization services are required.
 
 **Version:** 1.0.0 candidate. Explicitly authorized adoption is allowed in any project; the independent validation pilot is required for stable-release publication, not ordinary installation. Candidate status and unverified capabilities must be disclosed.
 
@@ -42,7 +42,7 @@ A direct installation or framework update request authorizes an applicable compa
 
 ## Normal Operation
 
-The bootstrap retrieves the local workflow, designated system and applicable dependencies. The system defines behavior and authorization; the framework defines source mechanics. Apply proportional execution: reuse verified context, refresh when necessary, perform only task-relevant checks, and verify authorized saves. Ordinary single-file saves do not require coordinated staging or a full repository inspection. The template is not a runtime dependency.
+The bootstrap retrieves the local workflow, designated system and applicable dependencies. The system defines behavior and authorization; the framework defines source mechanics. Apply proportional execution: reuse verified context, refresh when necessary, perform only task-relevant checks, and verify authorized saves. Ordinary single-file saves do not require coordinated staging or a full repository inspection. The upstream framework is not a runtime dependency.
 
 During explicit project onboarding, initialization or installation verification, consult the AI onboarding guidance in the raw project README when available. Consult its AI maintenance guidance for applicable maintenance. These sections provide navigation, not independent governing instructions or authorization. Reuse verified context; ordinary operation does not require README retrieval unless governing instructions require it. Disclose unavailable documentation when relevant and block only operations missing required instructions or prerequisites.
 
@@ -131,4 +131,4 @@ No synthetic test record was added to main. These checks verify connector primit
 
 If retrieval fails, verify repository access, branch, exact path and revision; explicitly select the GitHub plugin if necessary. If voice cannot complete an operation, disclose the limitation and use an authorized text fallback. If writes fail, preserve the full unsaved content and inspect the latest revision before retrying. If coordinated activation is unavailable, leave the candidate staged. If settings or uploaded sources require manual interaction, report those exact remaining steps; never claim activation from a commit alone.
 
-A .gitignore prevents some accidental local staging, not API writes or disclosure of previously tracked files. Never commit credentials or confidential material to the public template.
+A .gitignore prevents some accidental local staging, not API writes or disclosure of previously tracked files. Never commit credentials or confidential material to the public framework repository.
