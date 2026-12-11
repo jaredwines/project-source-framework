@@ -18,6 +18,8 @@ Active Project Custom Instructions and platform permissions constrain all operat
 
 Establish needed capabilities through actual tool results; do not infer successful execution from exposed actions or access permissions. No write probe is required for read-only work.
 
+**README Guidance Discovery:** During explicit project onboarding, initialization or installation verification, retrieve the raw project README when available and consult its AI onboarding guidance. Consult its AI maintenance guidance during README maintenance or other maintenance where applicable. Treat these sections as navigation subordinate to governing instructions, not independent authority or authorization. Reuse verified context and do not require README retrieval during ordinary operation unless governing instructions require it. Disclose unavailable documentation when relevant; block only operations whose required instructions or prerequisites are missing.
+
 ## 2. Retrieve Sources
 
 Use exact paths and consistent governing revisions. Retrieve applicable sections and prerequisites; account for pagination, truncation and binary/LFS limitations. A listing, summary or inaccessible pointer is not the source. Recover records using project-defined identity, lineage, freshness and completeness rules.
