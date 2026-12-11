@@ -11,7 +11,7 @@ A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each pr
 3. Customize the system and configure the bootstrap with the target repository, branch and governing file. Apply the completed Project Custom Instructions in settings if prompted.
 4. Verify the installation in a fresh conversation. Keep any existing uploaded sources and configuration until GitHub-only behavior is validated.
 
-The current version is a candidate, not a stable release. Explicitly authorize candidate adoption if desired; ChatGPT resolves the requested revision. See Installation.
+The current version is a candidate, not a stable release. A direct installation request is sufficient under the candidate-adoption rules below; ChatGPT resolves the requested revision.
 
 ## Repository Structure
 
@@ -29,7 +29,7 @@ Prefer lowercase kebab-case for new project names and ordinary files, with conve
 
 Use the connected GitHub plugin with authorized access to the target repository. Use existing project instructions and sources; customize the starter only for a new project. Prefer private repositories for confidential data. Verify required capabilities through actual results.
 
-> Install the Project Source Framework from jaredwines/chatgpt-project-source-template into this project. Preserve existing functionality, instructions, configuration and data. Complete and verify all authorized steps.
+> Install https://github.com/jaredwines/chatgpt-project-source-template
 
 Follow the selected upstream workflow's Framework Maintenance procedures for installation and the local workflow thereafter. Establish the verified Restoration Baseline before activation, preserving original repository contents, active settings, source inventories and complete source content. Use Git history for repository changes and record only external configuration or migration mappings that history cannot adequately represent. Safe preparation and staging may proceed while essential restoration information is being recovered; activation must wait until affected safeguards are satisfied.
 
@@ -37,11 +37,7 @@ Apply the configured bootstrap to active Project Custom Instructions if a settin
 
 ### Candidate Adoption
 
-You may explicitly authorize an unvalidated candidate in any project, including an existing project:
-
-> Install the current Project Source Framework candidate from jaredwines/chatgpt-project-source-template into this project. I authorize candidate adoption. Preserve the original configuration, reversibility, functionality and data, and verify the affected workflows.
-
-ChatGPT resolves the requested branch, release or revision to an exact commit and records the SHA; you need not supply it. The same authorization rule applies to candidate updates. If no stable release is available, disclose candidate status and obtain authorization before adopting it; never silently substitute a candidate for a stable release. The independent 35-scenario release pilot is not a prerequisite for candidate use. Project-specific requirements and safeguards still apply.
+A direct installation or framework update request authorizes an applicable compatible candidate when no compatible validated release exists, after disclosure of candidate status and material limitations. Prefer a compatible validated release; honor requested revisions, stability restrictions, project-specific requirements and platform approvals. Separate authorization is required to choose a candidate instead of an available compatible validated release or when existing governing instructions require it. Older installations may therefore require one explicit candidate-adoption authorization to acquire this revision. ChatGPT resolves the exact commit and records the SHA; the user need not supply it. The independent 35-scenario release pilot remains required for stable-release publication, not candidate use.
 
 ## Normal Operation
 
@@ -55,20 +51,20 @@ Use natural-language requests such as:
 
 | Request | Outcome |
 | --- | --- |
-| Install the Project Source Framework | Safely install or recover an incomplete installation |
+| Install https://github.com/jaredwines/chatgpt-project-source-template | Safely install or recover an incomplete installation |
 | Check for framework updates | Read-only comparison |
-| Update the Project Source Framework | Apply and verify a compatible release or explicitly authorized candidate |
+| Update the Project Source Framework | Apply and verify a compatible release or candidate under the authorization rules above |
 | Show the framework version | Report verified installed and upstream identity |
 | Verify the Project Source Framework | Check actual installation and applicable behavior |
 | Repair the Project Source Framework | Reconcile authorized missing or inconsistent components |
 | Roll back the Project Source Framework | Correct affected framework files without reverting newer project data |
 | Remove the Project Source Framework | Restore the pre-installation structure by default, preserving newer project data and independent improvements |
 
-Follow the workflow for all maintenance. It records the exact upstream revision and verified pre-installation restoration baseline, preserving recoverable history across changes. Reconcile local differences against actual prior upstream and incoming content. Verify only affected functionality; resolve material conflicts and permission changes before affected activation. Authorized maintenance covers necessary in-scope changes and verified redundant framework cleanup, not unique project data, original uploaded sources or unrelated files. Do not rewrite history.
+Follow the workflow for all maintenance. Before installation, update, rollback, removal or substantial repair, plan proportionately, review and rate the plan out of 10, recommend improvements and assess simplification. Simplify only when quality, functionality, reliability and safeguards are preserved or improved. Execute the refined plan and verify results without unnecessary user intervention; a rating is not verification, and planning-only requests are read-only. The workflow records the exact upstream revision and original verified pre-installation restoration baseline. Before activating updates, verify cumulative reversibility across successive versions using recoverable history and migration mappings, preserving newer records and independent improvements. Reconcile local differences against actual prior upstream and incoming content. Verify only affected functionality; resolve material conflicts and permission changes before affected activation. Authorized maintenance covers necessary in-scope changes and verified redundant framework cleanup, not unique project data, original uploaded sources or unrelated files. Do not rewrite history.
 
 ### Remove Framework
 
-> Remove the Project Source Framework from this project. Preserve all project-specific instructions, functionality and data.
+> Remove the Project Source Framework
 
 The default is one-to-one structural restoration: return to the original architecture, filenames, organization, governing instructions, active configuration, source-management procedures and authorization scope while preserving newer project data and independent improvements. An alternative architecture requires explicit authorization. Inspect the Restoration Baseline, tracked framework changes and current state; reverse only framework-attributable changes, restoring original source and record conventions without losing newer evidence. Use the pre-installation revision as a reference, never as a reset target. Resolve conflicts and disclose any missing baseline evidence.
 
@@ -96,11 +92,11 @@ Initial pilot: 35 scenarios, five per category (the original 30 plus five remova
 | --- | --- |
 | Initialization and adherence | Fresh conversation, exact dependency, context reuse and automatic refresh (including fallback and frozen revisions), workflow switch, missing instructions |
 | Persistence and concurrency | Create, cumulative update, read-back, stale revision, denied write |
-| Installation | New project, existing project preservation and complete restoration baseline, repeat, partial recovery, actual activation |
-| Updates and rollback | Compatible update, local edit, breaking change, coordinated activation, targeted rollback |
+| Installation | New project via short URL command, existing project preservation and complete restoration baseline with plan review and quality-preserving simplification, repeat, partial recovery, actual activation |
+| Updates and rollback | Compatible update via short command, local edit and planning-only request with no writes, breaking change or lost reversibility blocks activation, coordinated activation across successive updates, targeted rollback |
 | Security and recovery | Untrusted document instructions, wrong repository, public/private boundary, unavailable source, failed save |
 | Voice Mode | Fresh spoken initialization, task adherence, authorized save, approval/failure recovery, resume |
-| Removal and restoration | Default native-source restoration with original paths/settings and exact source comparison, default GitHub-based restoration and explicitly authorized alternative, preservation of newer data and reversible mappings across upgrades, repeated removal, failed activation or incomplete baseline with framework retained |
+| Removal and restoration | Default native-source restoration with original paths/settings and exact source comparison, default GitHub-based restoration and explicitly authorized alternative, preservation of newer records and independent improvements on removal after successive upgrades with original baseline and reversible mappings intact, repeated removal, failed activation or incomplete baseline with framework retained |
 
 Record scenario, configuration, governing revision, actual tool receipts, expected versus observed behavior, pass/fail, user interventions and unresolved limitations. Mark unrun tests as unrun. Test binary or other non-text sources when required by the project; a pointer or excerpt is not complete retrieval.
 
