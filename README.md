@@ -114,14 +114,14 @@ Candidate implementation; the 35-scenario independent behavioral pilot, native-s
 
 ### Connector Smoke Test
 
-Separate from the behavioral pilot, the following operations were exercised using synthetic data on the [validation-smoke branch](../../tree/validation-smoke), based on commit `1b4115925aaa370a601de413d2b68d3486276973`:
+Separate from the behavioral pilot, the following operations were exercised using synthetic data on the [validation-smoke branch](https://github.com/jaredwines/chatgpt-project-source-template/tree/validation-smoke), based on commit `1b4115925aaa370a601de413d2b68d3486276973`:
 
 | Check | Observed result |
 | --- | --- |
-| Create and exact read-back | Passed; [creation commit](../../commit/9bf58598f34c2615371465ee3b8f6377a996d3b7) |
-| Revision-aware cumulative update | Passed; original entry retained, new entry verified at [update commit](../../commit/0875a73faa1bb6aa5f829a181aad4f44a4379533) |
+| Create and exact read-back | Passed; [creation commit](https://github.com/jaredwines/chatgpt-project-source-template/commit/9bf58598f34c2615371465ee3b8f6377a996d3b7) |
+| Revision-aware cumulative update | Passed; original entry retained, new entry verified at [update commit](https://github.com/jaredwines/chatgpt-project-source-template/commit/0875a73faa1bb6aa5f829a181aad4f44a4379533) |
 | Stale blob SHA | Passed; GitHub returned HTTP 409 and the current record remained unchanged |
-| Delete disposable record and read-back | Passed; HTTP 404 after [cleanup commit](../../commit/6dc6ff2b0c2844eb17a94a1fca0b5bf363730b89) |
+| Delete disposable record and read-back | Passed; HTTP 404 after [cleanup commit](https://github.com/jaredwines/chatgpt-project-source-template/commit/6dc6ff2b0c2844eb17a94a1fca0b5bf363730b89) |
 | Cleanup integrity | Passed; comparison with the original base reported no changed files |
 
 No synthetic test record was added to main. These checks verify connector primitives, not autonomous framework behavior. Previous construction and maintenance also verified branch creation, revision-pinned retrieval, file updates, branch comparison and guarded activation. Independent project sessions are still needed for the behavioral pilot.
