@@ -26,6 +26,22 @@ The current version is a candidate, not a stable release. A direct installation 
 
 Prefer lowercase kebab-case for new project names and ordinary files, with conventional exceptions such as README.md and .gitignore. Preserve existing naming and organization unless a change is authorized. Keep the universal workflow identical except for installation metadata.
 
+## Architecture
+
+During ordinary operation, the active project bootstrap identifies the local repository and its governing sources. The local workflow defines source operations; the designated project system defines domain behavior and authorization. The upstream framework is used for installation and maintenance, not ordinary execution. The independent README template is optional and used only for authorized documentation work.
+
+```mermaid
+flowchart TD
+    accTitle: Project Source Framework architecture
+    accDescr: Active project instructions identify the local workflow and project system. The workflow manages source operations and the system defines project behavior and authorized scope. The upstream framework supports installation and maintenance, and the independent README template supports optional README work.
+    B[Active Project Custom Instructions] --> W[Local source workflow]
+    B --> S[Designated project system]
+    W --> O[Source operations]
+    S --> D[Project behavior and authorization]
+    U[Upstream framework] -->|Installation and maintenance| W
+    T[Independent README template] -->|Optional authorized work| R[Project README]
+```
+
 ## Installation
 
 Use the connected GitHub plugin with authorized access to the target repository. Use existing project instructions and sources; customize the starter only for a new project. Prefer private repositories for confidential data. Verify required capabilities through actual results.
@@ -132,3 +148,19 @@ No synthetic test record was added to main. These checks verify connector primit
 If retrieval fails, verify repository access, branch, exact path and revision; explicitly select the GitHub plugin if necessary. If voice cannot complete an operation, disclose the limitation and use an authorized text fallback. If writes fail, preserve the full unsaved content and inspect the latest revision before retrying. If coordinated activation is unavailable, leave the candidate staged. If settings or uploaded sources require manual interaction, report those exact remaining steps; never claim activation from a commit alone.
 
 A .gitignore prevents some accidental local staging, not API writes or disclosure of previously tracked files. Never commit credentials or confidential material to the public framework repository.
+
+<!--
+AI ONBOARDING — AI ASSISTANTS ONLY
+
+For explicit framework onboarding, initialization or installation verification, identify the actual target repository, branch, local workflow, designated system and applicable revisions. Retrieve the governing sources and required dependencies through authorized GitHub access. Consult Quick Start, Installation, Normal Operation and the applicable workflow procedures; recover the restoration baseline and project continuity information when required. The upstream bootstrap and starter system are templates, not active target settings or evidence of activation.
+
+Reuse verified context, verify applicable prerequisites and actual capabilities, and report readiness, unresolved limitations and candidate status. Do not infer installed configuration, restored state, activation or Voice Mode capability from repository files. This README is navigational guidance, not a governing source or independent authorization. Do not initiate unrelated operations.
+-->
+
+<!--
+AI MAINTENANCE — AI ASSISTANTS ONLY
+
+For applicable maintenance, establish the target, requested scope, authorization and actual current revision. Follow the governing workflow's Framework Maintenance, README Maintenance and recovery procedures as applicable. Preserve the restoration baseline, recoverable revision history, unique project content, protected records and existing safeguards. Apply proportionate review and quality-preserving simplification; do not initiate a new planning or audit cycle solely because this comment is read.
+
+For authorized README changes, retrieve the applicable revision of the independent template, preserve meaningful documentation and established references, and keep navigation aligned with actual governing sources. Maintain diagrams only where useful; verify accuracy and rendering when possible, and disclose unverified rendering. For authorized writes, verify complete saved content and affected references against the intended changes and previous revision. Report actual results, blockers and untested behavior. Do not treat planning as write authorization, change unrelated sources or settings, or install or update a downstream framework merely to conform to this README. HTML comments are not private storage.
+-->
