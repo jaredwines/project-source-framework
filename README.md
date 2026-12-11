@@ -1,4 +1,4 @@
-# Project Source Framework Guide
+# Project Source Framework
 
 A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each project keeps its own authoritative repository; the template is accessed only for installation and maintenance. No external scripts, servers or synchronization services are required.
 
@@ -30,7 +30,7 @@ Prefer lowercase kebab-case for new project names and ordinary files, with conve
 
 Use the connected GitHub plugin with authorized access to the target repository. Use existing project instructions and sources; customize the starter only for a new project. Prefer private repositories for confidential data. Verify required capabilities through actual results.
 
-> Install https://github.com/jaredwines/chatgpt-project-source-template
+> Install https://github.com/jaredwines/project-source-framework
 
 Follow the selected upstream workflow's Framework Maintenance procedures for installation and the local workflow thereafter. Establish the verified Restoration Baseline before activation, preserving original repository contents, active settings, source inventories and complete source content. Use Git history for repository changes and record only external configuration or migration mappings that history cannot adequately represent. Safe preparation and staging may proceed while essential restoration information is being recovered; activation must wait until affected safeguards are satisfied.
 
@@ -54,7 +54,7 @@ Use natural-language requests such as:
 
 | Request | Outcome |
 | --- | --- |
-| Install https://github.com/jaredwines/chatgpt-project-source-template | Safely install or recover an incomplete installation |
+| Install https://github.com/jaredwines/project-source-framework | Safely install or recover an incomplete installation |
 | Check for framework updates | Read-only comparison |
 | Update the Project Source Framework | Apply and verify a compatible release or candidate under the authorization rules above |
 | Show the framework version | Report verified installed and upstream identity |
@@ -115,14 +115,14 @@ Candidate implementation; the 35-scenario independent behavioral pilot, native-s
 
 ### Connector Smoke Test
 
-Separate from the behavioral pilot, the following operations were exercised using synthetic data on the [validation-smoke branch](https://github.com/jaredwines/chatgpt-project-source-template/tree/validation-smoke), based on commit `1b4115925aaa370a601de413d2b68d3486276973`:
+Separate from the behavioral pilot, the following operations were exercised using synthetic data on the [validation-smoke branch](https://github.com/jaredwines/project-source-framework/tree/validation-smoke), based on commit `1b4115925aaa370a601de413d2b68d3486276973`:
 
 | Check | Observed result |
 | --- | --- |
-| Create and exact read-back | Passed; [creation commit](https://github.com/jaredwines/chatgpt-project-source-template/commit/9bf58598f34c2615371465ee3b8f6377a996d3b7) |
-| Revision-aware cumulative update | Passed; original entry retained, new entry verified at [update commit](https://github.com/jaredwines/chatgpt-project-source-template/commit/0875a73faa1bb6aa5f829a181aad4f44a4379533) |
+| Create and exact read-back | Passed; [creation commit](https://github.com/jaredwines/project-source-framework/commit/9bf58598f34c2615371465ee3b8f6377a996d3b7) |
+| Revision-aware cumulative update | Passed; original entry retained, new entry verified at [update commit](https://github.com/jaredwines/project-source-framework/commit/0875a73faa1bb6aa5f829a181aad4f44a4379533) |
 | Stale blob SHA | Passed; GitHub returned HTTP 409 and the current record remained unchanged |
-| Delete disposable record and read-back | Passed; HTTP 404 after [cleanup commit](https://github.com/jaredwines/chatgpt-project-source-template/commit/6dc6ff2b0c2844eb17a94a1fca0b5bf363730b89) |
+| Delete disposable record and read-back | Passed; HTTP 404 after [cleanup commit](https://github.com/jaredwines/project-source-framework/commit/6dc6ff2b0c2844eb17a94a1fca0b5bf363730b89) |
 | Cleanup integrity | Passed; comparison with the original base reported no changed files |
 
 No synthetic test record was added to main. These checks verify connector primitives, not autonomous framework behavior. Previous construction and maintenance also verified branch creation, revision-pinned retrieval, file updates, branch comparison and guarded activation. Independent project sessions are still needed for the behavioral pilot.

@@ -2,7 +2,7 @@
 
 Framework: chatgpt-project-source-template
 Version: 1.0.0
-Upstream: jaredwines/chatgpt-project-source-template
+Upstream: jaredwines/project-source-framework
 Upstream revision: not-installed
 Pre-installation revision: not-installed
 
@@ -37,6 +37,8 @@ Check destination visibility before transferring information. Do not publish con
 ### Framework Maintenance
 
 Recognize natural-language install, update, check, show version, verify, repair, rollback and remove requests. Resolve the requested repository, release, branch or commit to an exact verified revision; the user need not supply a SHA. Default to a compatible validated release when available. An explicit installation or framework update request authorizes adoption of an applicable compatible candidate when no compatible validated release exists, provided candidate status and material limitations are disclosed before execution. Honor explicitly requested revisions and stability restrictions; obtain separate authorization for a candidate instead of an available compatible validated release or when existing project instructions require it. Apply the same preservation, reversibility and affected-functionality checks to candidates. The independent validation pilot is required for stable-release publication, not voluntary candidate adoption. Read-only and planning-only requests do not authorize writes. Do not alter upstream during downstream maintenance.
+
+**Upstream Identity:** Resolve the configured upstream repository to its verified canonical identity before upstream maintenance retrieval when necessary. For legacy repository references, verify repository identity and access to the exact recorded historical revision before using the current canonical path. Preserve historical revision metadata and restoration baselines. Resolve identity conflicts before affected operations. Do not introduce upstream retrieval requirements during ordinary project operation.
 
 **Maintenance Planning and Review:** Before installation, update, rollback, removal or substantial repair, develop a proportionate plan, review and rate it out of 10, recommend improvements and assess opportunities for simplification. Adopt simplifications only when they preserve or improve quality, functionality, reliability and existing safeguards. Execute the refined plan and verify the results without unnecessary user intervention. Respect project-specific authorization and platform approvals; resolve material blockers before affected execution. Ratings do not replace required safeguards or verification.
 
