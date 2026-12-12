@@ -4,9 +4,15 @@ A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each pr
 
 **Version:** 1.0.0 candidate. Explicitly authorized adoption is allowed in any project; the independent validation pilot is required for stable-release publication, not ordinary installation. Candidate status and unverified capabilities must be disclosed.
 
-**AI onboarding and maintenance:** To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance." Specify the target project when applicable.
+**AI onboarding and maintenance:** To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Verify the Project Source Framework installation" or "Check for framework updates." Specify the target project when applicable. To install or change a framework, use the explicit requests under [Installation](#installation) and [Framework Maintenance](#framework-maintenance), subject to their authorization rules.
 
-AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, follow the governing workflow and project instructions, respect permissions and disclose unavailable required sources. These requests do not independently grant write permissions. HTML comments are not private storage.
+AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, follow the governing workflow and project instructions, respect permissions and disclose unavailable required sources.
+
+These requests do not independently grant write permissions. HTML comments are not private storage.
+
+If your AI assistant cannot retrieve the required raw Markdown, enable authorized repository access or provide the complete raw source directly.
+
+[Quick Start](#quick-start) · [Architecture](#architecture) · [Installation](#installation) · [Normal Operation](#normal-operation) · [Framework Maintenance](#framework-maintenance) · [Validation Requirements](#validation-requirements) · [Troubleshooting](#troubleshooting)
 
 ## Quick Start
 
@@ -83,11 +89,25 @@ Use natural-language requests such as:
 | Roll back the Project Source Framework | Correct affected framework files without reverting newer project data |
 | Remove the Project Source Framework | Restore the pre-installation structure by default, preserving newer project data and independent improvements |
 
-Follow the workflow for all maintenance. Before installation, update, rollback, removal or substantial repair, plan proportionately, review and rate the plan out of 10, recommend improvements and assess simplification. Simplify only when quality, functionality, reliability and safeguards are preserved or improved. Execute the refined plan and verify results without unnecessary user intervention; a rating is not verification, and planning-only requests are read-only. The workflow records the exact upstream revision and original verified pre-installation restoration baseline. Before activating updates, verify cumulative reversibility across successive versions using recoverable history and migration mappings, preserving newer records and independent improvements. Reconcile local differences against actual prior upstream and incoming content. Verify only affected functionality; resolve material conflicts and permission changes before affected activation. Authorized maintenance covers necessary in-scope changes and verified redundant framework cleanup, not unique project data, original uploaded sources or unrelated files. Do not rewrite history.
+Follow the workflow for all maintenance.
+
+Before installation, update, rollback, removal or substantial repair, plan proportionately, review and rate the plan out of 10, recommend improvements and assess simplification. Simplify only when quality, functionality, reliability and safeguards are preserved or improved.
+
+Execute the refined plan and verify results without unnecessary user intervention; a rating is not verification, and planning-only requests are read-only. The workflow records the exact upstream revision and original verified pre-installation restoration baseline.
+
+Before activating updates, verify cumulative reversibility across successive versions using recoverable history and migration mappings, preserving newer records and independent improvements. Reconcile local differences against actual prior upstream and incoming content.
+
+Verify only affected functionality; resolve material conflicts and permission changes before affected activation. Authorized maintenance covers necessary in-scope changes and verified redundant framework cleanup, not unique project data, original uploaded sources or unrelated files. Do not rewrite history.
 
 ### Optional README Maintenance
 
-For an authorized README creation or improvement, use the independent [Universal README Template](https://github.com/jaredwines/universal-readme-template) under the workflow's README Maintenance provision. Retrieve the raw [readme-template.md](https://github.com/jaredwines/universal-readme-template/blob/07a16af21b22181678c473cb640108c94c5141b9/readme-template.md) at the exact template revision specified by the installed workflow by default, or an explicitly authorized compatible revision. Earlier framework revisions containing the full template retain their original revision-pinned retrieval contract; the [legacy path](project-readme-template.md) is now a compatibility reference, not a complete template. Standalone template usage does not require framework installation. Adapt it to the actual project, resolve placeholders, preserve unique documentation and include architecture diagrams only where useful. AI-only onboarding and maintenance are separate HTML comments by default; they are navigation, not governing authority or private storage. For example, request “Improve this project's README using the universal README template.” Planning-only requests do not authorize changes. Existing READMEs are not replaced automatically, the template is not installed in downstream projects, and ordinary operation does not depend on it.
+For an authorized README creation or improvement, use the independent [Universal README Template](https://github.com/jaredwines/universal-readme-template) under the workflow's README Maintenance provision.
+
+Retrieve the raw [readme-template.md](https://github.com/jaredwines/universal-readme-template/blob/07a16af21b22181678c473cb640108c94c5141b9/readme-template.md) at the exact template revision specified by the installed workflow by default, or an explicitly authorized compatible revision. Earlier framework revisions containing the full template retain their original revision-pinned retrieval contract; the [legacy path](project-readme-template.md) is now a compatibility reference, not a complete template.
+
+Standalone template usage does not require framework installation. Adapt it to the actual project, resolve placeholders, preserve unique documentation and include diagrams and charts only where useful.
+
+AI-only onboarding and maintenance are separate HTML comments by default; they are navigation, not governing authority or private storage. For example, request “Improve this project's README using the universal README template.” Planning-only requests do not authorize changes. Existing READMEs are not replaced automatically, the template is not installed in downstream projects, and ordinary operation does not depend on it.
 
 ### Remove Framework
 
@@ -95,7 +115,11 @@ For an authorized README creation or improvement, use the independent [Universal
 
 The default is one-to-one structural restoration: return to the original architecture, filenames, organization, governing instructions, active configuration, source-management procedures and authorization scope while preserving newer project data and independent improvements. An alternative architecture requires explicit authorization. Inspect the Restoration Baseline, tracked framework changes and current state; reverse only framework-attributable changes, restoring original source and record conventions without losing newer evidence. Use the pre-installation revision as a reference, never as a reset target. Resolve conflicts and disclose any missing baseline evidence.
 
-Prepare and verify the restored configuration and complete source access, including reversible record conversions. Restore and verify required native uploads before disabling GitHub-based instructions, where applicable. Activate and validate the replacement before cleanup; use the maintenance handoff for any manual settings or source steps. Then reverse only authorized framework-attributable changes, retaining project-owned content, newer data, repository and reachable Git history. Compare the final actual file inventory and contents, settings, source inventory and contents, procedures, authorization and behavior against the original baseline and reconciled expected state. Report exact matches, intentional differences and unresolved items separately. Claim one-to-one structural restoration only when verified; inaccessible settings or sources, missing evidence and unresolved conflicts prevent that claim. If critical checks fail, retain or recover the working configuration. Repeated completed removal is a no-op; incomplete removal resumes from verified state. No full repository reset or history rewrite is required.
+Prepare and verify the restored configuration and complete source access, including reversible record conversions. Restore and verify required native uploads before disabling GitHub-based instructions, where applicable.
+
+Activate and validate the replacement before cleanup; use the maintenance handoff for any manual settings or source steps. Then reverse only authorized framework-attributable changes, retaining project-owned content, newer data, repository and reachable Git history.
+
+Compare the final actual file inventory and contents, settings, source inventory and contents, procedures, authorization and behavior against the original baseline and reconciled expected state. Report exact matches, intentional differences and unresolved items separately. Claim one-to-one structural restoration only when verified; inaccessible settings or sources, missing evidence and unresolved conflicts prevent that claim. If critical checks fail, retain or recover the working configuration. Repeated completed removal is a no-op; incomplete removal resumes from verified state. No full repository reset or history rewrite is required.
 
 ### Resume Interrupted Maintenance
 
@@ -167,4 +191,6 @@ AI MAINTENANCE — AI ASSISTANTS ONLY
 For applicable maintenance, establish the target, requested scope, authorization and actual current revision. Follow the governing workflow's Framework Maintenance, README Maintenance and recovery procedures as applicable. Preserve the restoration baseline, recoverable revision history, unique project content, protected records and existing safeguards. Apply proportionate review and quality-preserving simplification; do not initiate a new planning or audit cycle solely because this comment is read.
 
 For authorized README changes, retrieve the applicable revision of the independent template, preserve meaningful documentation and established references, and keep navigation aligned with actual governing sources. Maintain diagrams and charts only where useful; verify accuracy and rendering when possible, and disclose unverified rendering. For quantitative charts, use traceable data, appropriate labels, units and scales, distinguish actual measurements from estimates or examples, and never fabricate measurements or substitute zero for missing data. For authorized writes, verify complete saved content and affected references against the intended changes and previous revision. Report actual results, blockers and untested behavior. Do not treat planning as write authorization, change unrelated sources or settings, or install or update a downstream framework merely to conform to this README. HTML comments are not private storage.
+
+For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements, including diagram and chart readability, label wrapping and alignment where relevant. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
 -->
