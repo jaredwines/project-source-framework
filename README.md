@@ -4,6 +4,10 @@ A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each pr
 
 **Version:** 1.0.0 candidate. Explicitly authorized adoption is allowed in any project; the independent validation pilot is required for stable-release publication, not ordinary installation. Candidate status and unverified capabilities must be disclosed.
 
+**AI onboarding and maintenance:** To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance." Specify the target project when applicable.
+
+AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, follow the governing workflow and project instructions, respect permissions and disclose unavailable required sources. These requests do not independently grant write permissions. HTML comments are not private storage.
+
 ## Quick Start
 
 1. Use an existing project repository or create a target from the template. Use disposable projects and synthetic data for the independent release pilot.
@@ -162,5 +166,5 @@ AI MAINTENANCE — AI ASSISTANTS ONLY
 
 For applicable maintenance, establish the target, requested scope, authorization and actual current revision. Follow the governing workflow's Framework Maintenance, README Maintenance and recovery procedures as applicable. Preserve the restoration baseline, recoverable revision history, unique project content, protected records and existing safeguards. Apply proportionate review and quality-preserving simplification; do not initiate a new planning or audit cycle solely because this comment is read.
 
-For authorized README changes, retrieve the applicable revision of the independent template, preserve meaningful documentation and established references, and keep navigation aligned with actual governing sources. Maintain diagrams only where useful; verify accuracy and rendering when possible, and disclose unverified rendering. For authorized writes, verify complete saved content and affected references against the intended changes and previous revision. Report actual results, blockers and untested behavior. Do not treat planning as write authorization, change unrelated sources or settings, or install or update a downstream framework merely to conform to this README. HTML comments are not private storage.
+For authorized README changes, retrieve the applicable revision of the independent template, preserve meaningful documentation and established references, and keep navigation aligned with actual governing sources. Maintain diagrams and charts only where useful; verify accuracy and rendering when possible, and disclose unverified rendering. For quantitative charts, use traceable data, appropriate labels, units and scales, distinguish actual measurements from estimates or examples, and never fabricate measurements or substitute zero for missing data. For authorized writes, verify complete saved content and affected references against the intended changes and previous revision. Report actual results, blockers and untested behavior. Do not treat planning as write authorization, change unrelated sources or settings, or install or update a downstream framework merely to conform to this README. HTML comments are not private storage.
 -->
