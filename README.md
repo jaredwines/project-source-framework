@@ -34,7 +34,7 @@ The current version is a candidate, not a stable release. A direct installation 
 | README.md | This guide |
 | .gitignore | Local secrets, caches and editor artifacts; not a security boundary |
 
-Prefer lowercase kebab-case for new project names and ordinary files, with conventional exceptions such as README.md and .gitignore. Preserve existing naming and organization unless a change is authorized. Keep the universal workflow identical except for installation metadata.
+Prefer lowercase kebab-case for new project names and ordinary files, with conventional exceptions such as README.md and .gitignore. Preserve existing naming and organization unless a change is authorized. Keep the universal workflow identical except for installation metadata by default. Preserve explicitly authorized local workflow differences and reconcile them against upstream during maintenance.
 
 ## Architecture
 
