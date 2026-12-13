@@ -18,7 +18,7 @@ If your AI assistant cannot retrieve the required raw Markdown, enable authorize
 
 1. Use an existing project repository or create a target from the template. Use disposable projects and synthetic data for the independent release pilot.
 2. Connect the GitHub plugin and grant access to the target. In the target ChatGPT Project, request installation using the example in Installation.
-3. Customize the system and configure the bootstrap with the target repository, branch and governing file. Apply the completed Project Custom Instructions in settings if prompted.
+3. Customize the system and configure the bootstrap with the target repository, branch and governing file. Apply the completed Project Custom Instructions through an authorized non-browser capability, or have the user apply them manually if unavailable.
 4. Verify the installation in a fresh conversation. Keep any existing uploaded sources and configuration until GitHub-only behavior is validated.
 
 The current version is a candidate, not a stable release. A direct installation request is sufficient under the candidate-adoption rules below; ChatGPT resolves the requested revision.
@@ -60,7 +60,7 @@ Use the connected GitHub plugin with authorized access to the target repository.
 
 Follow the selected upstream workflow's Framework Maintenance procedures for installation and the local workflow thereafter. Establish the verified Restoration Baseline before activation, preserving original repository contents, active settings, source inventories and complete source content. Use Git history for repository changes and record only external configuration or migration mappings that history cannot adequately represent. Safe preparation and staging may proceed while essential restoration information is being recovered; activation must wait until affected safeguards are satisfied.
 
-Apply the configured bootstrap to active Project Custom Instructions if a settings action is unavailable. A committed text file is not proof of actual settings activation. Verify applicable functionality and retain original uploaded sources until replacement operation is verified and removal explicitly authorized. Installation is safe to repeat. Report actual completed milestones and remaining steps.
+Use an authorized non-browser capability to apply the configured bootstrap to active Project Custom Instructions when available. Otherwise, provide the complete bootstrap and manual steps for the user. Do not use in-app browser control, Computer Use or browser automation for framework operations or fallback. A committed text file is not proof of actual settings activation. Verify applicable functionality and retain original uploaded sources until replacement operation is verified and removal explicitly authorized. Installation is safe to repeat. Report actual completed milestones and remaining steps.
 
 ### Candidate Adoption
 
@@ -173,7 +173,7 @@ No synthetic test record was added to main. These checks verify connector primit
 
 ## Troubleshooting
 
-If retrieval fails, verify repository access, branch, exact path and revision; explicitly select the GitHub plugin if necessary. If voice cannot complete an operation, disclose the limitation and use an authorized text fallback. If writes fail, preserve the full unsaved content and inspect the latest revision before retrying. If coordinated activation is unavailable, leave the candidate staged. If settings or uploaded sources require manual interaction, report those exact remaining steps; never claim activation from a commit alone.
+If retrieval fails, verify repository access, branch, exact path and revision; explicitly select the GitHub plugin if necessary. If voice cannot complete an operation, disclose the limitation and use an authorized text fallback. If writes fail, preserve the full unsaved content and inspect the latest revision before retrying. If coordinated activation is unavailable, leave the candidate staged. If settings or uploaded sources require interface access unavailable through authorized non-browser capabilities, hand off those exact remaining steps and verification requirements to the user; never claim activation from a commit alone.
 
 A .gitignore prevents some accidental local staging, not API writes or disclosure of previously tracked files. Never commit credentials or confidential material to the public framework repository.
 
@@ -192,5 +192,5 @@ For applicable maintenance, establish the target, requested scope, authorization
 
 For authorized README changes, retrieve the applicable revision of the independent template, preserve meaningful documentation and established references, and keep navigation aligned with actual governing sources. Maintain diagrams and charts only where useful; verify accuracy and rendering when possible, and disclose unverified rendering. For quantitative charts, use traceable data, appropriate labels, units and scales, distinguish actual measurements from estimates or examples, and never fabricate measurements or substitute zero for missing data. For authorized writes, verify complete saved content and affected references against the intended changes and previous revision. Report actual results, blockers and untested behavior. Do not treat planning as write authorization, change unrelated sources or settings, or install or update a downstream framework merely to conform to this README. HTML comments are not private storage.
 
-For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements, including diagram and chart readability, label wrapping and alignment where relevant. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
+For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Use authorized non-browser rendering or preview artifacts; do not use in-app browser control, Computer Use or browser automation for these checks. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements, including diagram and chart readability, label wrapping and alignment where relevant. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
 -->
