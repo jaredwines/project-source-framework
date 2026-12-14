@@ -2,7 +2,7 @@
 
 A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each project keeps its own authoritative repository; the upstream framework is accessed only for installation and maintenance. No external scripts, servers or synchronization services are required.
 
-**Version:** 1.0.0 candidate. Explicitly authorized adoption is allowed in any project; the independent validation pilot is required for stable-release publication, not ordinary installation. Candidate status and unverified capabilities must be disclosed.
+**Version:** 1.0.0 candidate. Explicitly authorized adoption is allowed in eligible projects, subject to the Repository Installation Blacklist and existing safeguards; the independent validation pilot is required for stable-release publication, not ordinary installation. Candidate status and unverified capabilities must be disclosed.
 
 **AI onboarding and maintenance:** To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Verify the Project Source Framework installation" or "Check for framework updates." Specify the target project when applicable. To install or change a framework, use the explicit requests under [Installation](#installation) and [Framework Maintenance](#framework-maintenance), subject to their authorization rules.
 
@@ -58,9 +58,15 @@ Use the connected GitHub plugin with authorized access to the target repository.
 
 > Install https://github.com/jaredwines/project-source-framework
 
-Follow the selected upstream workflow's Framework Maintenance procedures for installation and the local workflow thereafter. Establish the verified Restoration Baseline before activation, preserving original repository contents, active settings, source inventories and complete source content. Use Git history for repository changes and record only external configuration or migration mappings that history cannot adequately represent. Safe preparation and staging may proceed while essential restoration information is being recovered; activation must wait until affected safeguards are satisfied.
+Before any installation-related target mutation, follow the current upstream workflow's [Repository Installation Blacklist](project-source-workflow.md#repository-installation-blacklist), even when selecting a historical revision. Follow the selected upstream workflow's Framework Maintenance procedures for installation and the local workflow thereafter. Establish the verified Restoration Baseline before activation, preserving original repository contents, active settings, source inventories and complete source content. Use Git history for repository changes and record only external configuration or migration mappings that history cannot adequately represent. Safe preparation and staging may proceed while essential restoration information is being recovered; activation must wait until affected safeguards are satisfied.
 
 Use an authorized non-browser capability to apply the configured bootstrap to active Project Custom Instructions when available. Otherwise, provide the complete bootstrap and manual steps for the user. Do not use in-app browser control, Computer Use or browser automation for framework operations or fallback. A committed text file is not proof of actual settings activation. Verify applicable functionality and retain original uploaded sources until replacement operation is verified and removal explicitly authorized. Installation is safe to repeat. Report actual completed milestones and remaining steps.
+
+### Repository Installation Blacklist
+
+The [authoritative blacklist and enforcement procedure](project-source-workflow.md#repository-installation-blacklist) are maintained only in the current upstream workflow. Verify the actual target's stable GitHub repository ID against the current policy before installation, reinstallation, recovery or any update, repair or rollback that would introduce or reactivate the framework. A listed repository or unverifiable identity or policy blocks the operation before any target mutation; historical versions, renames and explicit installation requests do not override it. Removing a restriction requires a separately authorized upstream policy change.
+
+Ordinary project operation, read-only verification and authorized removal remain unaffected. This is a framework instruction safeguard, not a GitHub permission or technical write barrier.
 
 ### Project Discovery and Isolation
 
@@ -95,7 +101,7 @@ Use natural-language requests such as:
 | Roll back the Project Source Framework | Correct affected framework files without reverting newer project data |
 | Remove the Project Source Framework | Restore the pre-installation structure by default, preserving newer project data and independent improvements |
 
-Follow the workflow for all maintenance.
+Follow the workflow for all maintenance, including the mandatory current [Repository Installation Blacklist](project-source-workflow.md#repository-installation-blacklist) check for applicable installation-related operations.
 
 Before installation, update, rollback, removal or substantial repair, plan proportionately, review and rate the plan out of 10, recommend improvements and assess simplification. Simplify only when quality, functionality, reliability and safeguards are preserved or improved.
 
@@ -138,6 +144,8 @@ After completing the manual steps, return to the same conversation or paste the 
 The assistant must re-read the actual repository and relevant historical workflow, verify current settings and source access where possible, and check for intervening changes. The handoff is not proof of activation. For removal, use the former workflow only to complete the explicitly requested transition; do not reinstall it or remove files until replacement operation is validated.
 
 ## Validation Requirements
+
+For blacklist changes, verify the current policy and stable target ID, denial before any mutation for listed, renamed, historical-revision, resumed and override requests, fail-closed behavior when identity or policy cannot be verified, and unchanged behavior for eligible targets, ordinary native operation, read-only verification, removal and registry discovery. Use read-only and disposable synthetic scenarios; never attempt a real write to a protected repository as a test. Distinguish source checks from independent behavioral results and report unrun checks.
 
 For ordinary operations and explicitly authorized adoption, verify the affected operation, preservation and applicable project functionality. Before relying on branchless publication, validate complete candidate retrieval, guarded non-forced activation, stale-head rejection, recovery, reachable restoration history, and preservation of the configured branch inventory; respect repository protections and disclose untested capabilities. The full pilot below is required before declaring a stable release, not before voluntary installation or updates. Do not impose unrelated tests on routine maintenance.
 
