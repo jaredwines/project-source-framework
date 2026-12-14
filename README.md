@@ -12,7 +12,13 @@ These requests do not independently grant write permissions. HTML comments are n
 
 If your AI assistant cannot retrieve the required raw Markdown, enable authorized repository access or provide the complete raw source directly.
 
-[Quick Start](#quick-start) · [Architecture](#architecture) · [Installation](#installation) · [Normal Operation](#normal-operation) · [Framework Maintenance](#framework-maintenance) · [Validation Requirements](#validation-requirements) · [Troubleshooting](#troubleshooting)
+[Platform Scope](#platform-scope) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Installation](#installation) · [Normal Operation](#normal-operation) · [Framework Maintenance](#framework-maintenance) · [Validation Requirements](#validation-requirements) · [Troubleshooting](#troubleshooting)
+
+## Platform Scope
+
+The Project Source Framework is designed exclusively for ChatGPT Projects. Projects requiring Codex support independently establish and maintain their own native integration, such as standalone skills or `AGENTS.md` instructions. The framework does not install, configure or manage Codex integrations.
+
+Codex-only projects do not require framework installation. Projects supporting both platforms may use the framework for ChatGPT while independently maintaining their Codex integration and sharing authoritative project sources. Direct authorized GitHub repository access does not require framework installation. Existing project instructions, permissions and source governance still apply.
 
 ## Quick Start
 
@@ -58,7 +64,7 @@ Use the connected GitHub plugin with authorized access to the target repository.
 
 > Install https://github.com/jaredwines/project-source-framework
 
-Before any installation-related target mutation, follow the current upstream workflow's [Repository Installation Blacklist](project-source-workflow.md#repository-installation-blacklist), even when selecting a historical revision. Follow the selected upstream workflow's Framework Maintenance procedures for installation and the local workflow thereafter. Establish the verified Restoration Baseline before activation, preserving original repository contents, active settings, source inventories and complete source content. Use Git history for repository changes and record only external configuration or migration mappings that history cannot adequately represent. Safe preparation and staging may proceed while essential restoration information is being recovered; activation must wait until affected safeguards are satisfied.
+Before any installation-related target mutation, establish the intended ChatGPT Project integration under [Platform Scope](#platform-scope) and follow the current upstream workflow's [Repository Installation Blacklist](project-source-workflow.md#repository-installation-blacklist), even when selecting a historical revision. Follow the selected upstream workflow's Framework Maintenance procedures for installation and the local workflow thereafter. Establish the verified Restoration Baseline before activation, preserving original repository contents, active settings, source inventories and complete source content. Use Git history for repository changes and record only external configuration or migration mappings that history cannot adequately represent. Safe preparation and staging may proceed while essential restoration information is being recovered; activation must wait until affected safeguards are satisfied.
 
 Use an authorized non-browser capability to apply the configured bootstrap to active Project Custom Instructions when available. Otherwise, provide the complete bootstrap and manual steps for the user. Do not use in-app browser control, Computer Use or browser automation for framework operations or fallback. A committed text file is not proof of actual settings activation. Verify applicable functionality and retain original uploaded sources until replacement operation is verified and removal explicitly authorized. Installation is safe to repeat. Report actual completed milestones and remaining steps.
 
