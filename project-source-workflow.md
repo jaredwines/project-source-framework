@@ -53,6 +53,7 @@ This is the single authoritative blacklist, maintained in the current upstream w
 | Public repository (reference name) | GitHub repository ID |
 | --- | --- |
 | `jaredwines/rotom-support` | `1390601496` |
+| `jaredwines/steamdeck-support` | `1435062198` |
 
 Before any installation, reinstallation, installation recovery, or update, repair or rollback that would introduce or reactivate the framework, resolve the actual target repository through authorized GitHub access and verify its stable repository ID. Retrieve the complete current upstream workflow at the verified current default-branch commit, independently of the requested installation revision or installed local copy. Match the verified ID against the current blacklist; names are descriptive, not identity keys. Renames, transfers, aliases, direct ID requests, historical revision selection and resumed maintenance do not bypass this check.
 
