@@ -1,8 +1,14 @@
 # Project Source Framework
 
+> **Deprecated — retained for recovery.** PSF is retired from the owner's native AI ecosystem. Do not use it for new installations or reactivate it during onboarding. Native assistants follow each project's canonical instructions and verified local-source procedures; GitHub remains available for synchronization, history and recovery. This repository and its history are retained, not deleted. GitHub's archive flag is a separate administrative step; this notice does not establish that it has been set.
+
+Concept Tickets removed PSF at [e39a7c8](https://github.com/jaredwines/concept-tickets/commit/e39a7c8ec438b817a07c6823c82f21c2a398b0b6), and AI Ecosystem Hub at [8b1f261](https://github.com/jaredwines/ai-ecosystem-hub/commit/8b1f261ee66c589b1ac94e0591673cca50f57153). Their native functionality and recovery history remain. Private repositories and actual ChatGPT settings were excluded from this retirement review; no claim is made that every possible installation is removed.
+
+The documentation below describes the historical candidate. Installation examples are preserved as historical reference, not recommendations. For an existing installation, follow its owning instructions and the applicable removal/recovery safeguards; do not remove original sources, records or settings without scoped authorization and verification. Existing pinned installations are not automatically changed.
+
 A minimal, reusable GitHub-backed source framework for ChatGPT Projects. Each project keeps its own authoritative repository; the upstream framework is accessed only for installation and maintenance. No external scripts, servers or synchronization services are required.
 
-**Version:** 1.0.0 candidate. Explicitly authorized adoption is allowed in eligible projects, subject to the Repository Installation Blacklist and existing safeguards; the independent validation pilot is required for stable-release publication, not ordinary installation. Candidate status and unverified capabilities must be disclosed.
+**Status:** Deprecated. Last candidate version: 1.0.0; no stable release was certified. Historical candidate validation limitations remain below.
 
 **AI onboarding and maintenance:** To use this repository's AI guidance, provide its repository URL to your AI assistant and request an applicable operation, such as "Verify the Project Source Framework installation" or "Check for framework updates." Specify the target project when applicable. To install or change a framework, use the explicit requests under [Installation](#installation) and [Framework Maintenance](#framework-maintenance), subject to their authorization rules.
 

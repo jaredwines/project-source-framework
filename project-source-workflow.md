@@ -1,5 +1,7 @@
 # Project Source Workflow
 
+**Deprecated — preservation and removal only:** PSF is retired from the owner's native AI ecosystem. Do not newly install, adopt, reinstall or reactivate it. Preserve existing pinned installations and their safeguards until separately authorized, verified removal or recovery; do not automatically change consumers or private settings. The procedures below are retained for historical interpretation and authorized preservation, removal and recovery, not new adoption. All identity, eligibility, authorization, privacy and restoration safeguards remain applicable. GitHub archival status is separate from this lifecycle notice.
+
 Framework: chatgpt-project-source-template
 Version: 1.0.0
 Upstream: jaredwines/project-source-framework
